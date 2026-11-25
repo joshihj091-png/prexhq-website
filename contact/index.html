@@ -111,6 +111,7 @@ button{font:inherit}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .hero .note{margin-top:18px;font-size:15px;color:var(--silver)}
 .hero .note strong{color:var(--pearl);font-weight:600}
+.hero .note a{color:var(--pearl);text-decoration-color:var(--moon);text-underline-offset:3px}
 .facts-row{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(184,194,209,.15);font-size:15px;color:var(--silver)}
 .facts-row b{color:var(--pearl);font-weight:600;font-family:Sora,sans-serif}
 
@@ -377,6 +378,13 @@ main.inner .handover{padding-top:104px}
 .tile p{color:var(--muted)}
 .tile .btn{margin-top:auto;align-self:flex-start}
 .tile .where{font-size:14px;color:var(--deep);font-weight:600}
+.tile-wa{grid-column:1/-1;flex-direction:row;align-items:center;gap:32px;border-color:var(--moon)}
+.tile-wa .wa-copy{display:flex;flex-direction:column;gap:10px;flex:1}
+.tile-wa .wa-number{font-family:Sora,sans-serif;font-size:22px;font-weight:600;color:var(--ink);letter-spacing:.01em}
+.wa-qr{margin:0;text-align:center;flex:0 0 auto}
+.wa-qr img{display:block;width:132px;height:132px;border:1px solid var(--line);border-radius:12px;padding:6px;background:#fff}
+.wa-qr figcaption{margin-top:8px;font-size:13px;color:var(--muted);max-width:140px}
+@media (max-width:640px){.tile-wa{flex-direction:column;align-items:flex-start}.wa-qr{display:none}}
 .tile ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:15px}
 .tile li{padding-left:18px;position:relative}
 .tile li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--moon)}
@@ -470,6 +478,18 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
     <div class="wrap">
       <h2 id="ways-title" class="sr">Ways to reach us</h2>
       <div class="tiles" style="margin-top:0">
+        <div class="tile tile-wa">
+          <div class="wa-copy">
+            <h3>Message Prex on WhatsApp</h3>
+            <p>Ask anything about Prex, at any hour. Prex itself answers in seconds, and Harish follows up when you'd rather talk to a person.</p>
+            <p class="wa-number">+977 976-7594890</p>
+            <a class="btn btn-deep" href="https://wa.me/9779767594890?text=Hi%20Prex" rel="noopener">Message Prex on WhatsApp</a>
+          </div>
+          <figure class="wa-qr">
+            <img src="/assets/whatsapp-qr.svg" width="132" height="132" alt="QR code that opens a WhatsApp chat with Prex">
+            <figcaption>On a computer? Scan with your phone.</figcaption>
+          </figure>
+        </div>
         <div class="tile"><h3>Get a free pilot</h3><p>Send up to 20 recent customer questions and see how Prex would answer them, within two working days.</p><a class="btn btn-deep" href="mailto:contact@prexhq.com?subject=Free%20pilot%20request&amp;body=Business%20name%3A%0AField%20%28property%2C%20clinic%2C%20consultancy%20or%20other%29%3A%0ACity%20and%20country%3A%0ARoughly%20how%20many%20enquiries%20you%20get%20each%20week%3A%0A%0APaste%20up%20to%2020%20recent%20customer%20questions%20below.%20Please%20remove%20names%20and%20phone%20numbers%20first.%0A%0A">Get a free pilot</a></div>
         <div class="tile"><h3>Book a call</h3><p>A 20-minute video call to see Prex on the kind of enquiries your business gets.</p><a class="btn btn-deep" href="mailto:contact@prexhq.com?subject=Book%20a%20call&amp;body=Your%20name%3A%0ABusiness%20name%3A%0AWebsite%20or%20Instagram%3A%0ABest%20day%20and%20time%3A%0AYour%20time%20zone%3A%0A">Book a call</a></div>
         <div class="tile"><p class="where">Exporters in Kathmandu valley</p><h3>Book a free visit</h3><p>We come to your office or factory for 30 minutes to talk about Prex Export Desk.</p><a class="btn btn-deep" href="mailto:contact@prexhq.com?subject=Export%20Desk%20visit&amp;body=Business%20name%3A%0AWhat%20you%20make%3A%0AWhere%20in%20Kathmandu%20valley%3A%0ABest%20phone%20number%3A%0A">Book a free visit</a></div>
@@ -482,7 +502,7 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
     <div class="wrap">
       <h2 id="else-title">Other ways to find us</h2>
       <ul class="facts-list">
-        <li><b>WhatsApp</b><span>From 30 November, message Prex on WhatsApp and Prex itself will answer.</span></li>
+        <li><b>WhatsApp</b><span><a href="https://wa.me/9779767594890?text=Hi%20Prex" rel="noopener">+977 976-7594890</a>. Prex answers day and night.</span></li>
         <li><b>Location</b><span>Kathmandu, Nepal. We work with businesses online, anywhere.</span></li>
       </ul>
       <div class="social" aria-label="Prex on social media"><a href="https://www.facebook.com/profile.php?id=61596306454672" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/prex.hq/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/company/prexhq/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://x.com/prex_hq" rel="me noopener" target="_blank">X</a><a href="https://www.youtube.com/@prexhq" rel="me noopener" target="_blank">YouTube</a></div>

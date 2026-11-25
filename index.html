@@ -114,6 +114,7 @@ button{font:inherit}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .hero .note{margin-top:18px;font-size:15px;color:var(--silver)}
 .hero .note strong{color:var(--pearl);font-weight:600}
+.hero .note a{color:var(--pearl);text-decoration-color:var(--moon);text-underline-offset:3px}
 .facts-row{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(184,194,209,.15);font-size:15px;color:var(--silver)}
 .facts-row b{color:var(--pearl);font-weight:600;font-family:Sora,sans-serif}
 
@@ -380,6 +381,13 @@ main.inner .handover{padding-top:104px}
 .tile p{color:var(--muted)}
 .tile .btn{margin-top:auto;align-self:flex-start}
 .tile .where{font-size:14px;color:var(--deep);font-weight:600}
+.tile-wa{grid-column:1/-1;flex-direction:row;align-items:center;gap:32px;border-color:var(--moon)}
+.tile-wa .wa-copy{display:flex;flex-direction:column;gap:10px;flex:1}
+.tile-wa .wa-number{font-family:Sora,sans-serif;font-size:22px;font-weight:600;color:var(--ink);letter-spacing:.01em}
+.wa-qr{margin:0;text-align:center;flex:0 0 auto}
+.wa-qr img{display:block;width:132px;height:132px;border:1px solid var(--line);border-radius:12px;padding:6px;background:#fff}
+.wa-qr figcaption{margin-top:8px;font-size:13px;color:var(--muted);max-width:140px}
+@media (max-width:640px){.tile-wa{flex-direction:column;align-items:flex-start}.wa-qr{display:none}}
 .tile ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:15px}
 .tile li{padding-left:18px;position:relative}
 .tile li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--moon)}
@@ -485,6 +493,7 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
 .try-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
 .try h2{font-weight:700;font-size:clamp(32px,4vw,52px);letter-spacing:-.035em;line-height:1.08;max-width:12em}
 .try-note{color:var(--silver);font-size:15px;margin-top:18px}
+.try-note a{color:var(--white);font-weight:600;text-decoration-color:var(--moon);text-underline-offset:3px}
 @media (max-width:900px){
   .stage{height:auto;min-height:calc(100svh - 68px);max-height:none}
   .stage-grid{grid-template-columns:minmax(0,1fr);gap:14px;align-items:start;padding-top:28px;padding-bottom:120px}
@@ -633,7 +642,7 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
       <div>
         <h2 id="try-title">Your turn. Be the customer.</h2>
         <p class="intro">Pick a business, then tap a reply. Prex answers the way it would on your WhatsApp.</p>
-        <p class="try-note">Message the real Prex on WhatsApp from 30 November.</p>
+        <p class="try-note">Or message the real Prex on WhatsApp: <a href="https://wa.me/9779767594890?text=Hi%20Prex" rel="noopener">+977 976-7594890</a></p>
       </div>
       <div class="demo" id="demo">
         <div class="demo-tabs" role="tablist" aria-label="Choose a business">
