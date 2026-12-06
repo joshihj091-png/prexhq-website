@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prex · AI assistants that answer your customers on WhatsApp</title>
-<meta name="description" content="Prex answers your customers on WhatsApp in under a minute, day and night. It asks the right questions, books the next step and hands every lead to your team, ready to close.">
-<meta property="og:title" content="Prex · Every customer, seen.">
-<meta property="og:description" content="AI assistants that answer your customers on WhatsApp in under a minute, day and night. Try the live demo.">
+<title>Prex · Customers anywhere can find you, ask you and buy from you</title>
+<meta name="description" content="Prex is an AI services company in Nepal. We check what AI apps and search engines say about your business, answer every customer on WhatsApp in their own language, and take Nepali products to buyers abroad.">
+<meta property="og:title" content="Prex · Find you. Ask you. Buy from you.">
+<meta property="og:description" content="An AI services company in Nepal: a free AI check of what AI apps and search engines say about your business, WhatsApp answers in any language, and Export Desk for Nepali makers.">
 <meta property="og:url" content="https://prexhq.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://prexhq.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Prex","url":"https://prexhq.com/","logo":"https://prexhq.com/assets/prex-logo-512.png","email":"contact@prexhq.com","description":"An AI front desk that answers businesses' customers on WhatsApp in under a minute, day and night.","founder":{"@type":"Person","name":"Harish Joshi"},"sameAs":["https://www.facebook.com/profile.php?id=61596306454672","https://www.instagram.com/prex.hq/","https://www.linkedin.com/company/prexhq/","https://x.com/prex_hq","https://www.youtube.com/@prexhq"]}</script>
-<meta name="theme-color" content="#0B1426">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Prex","url":"https://prexhq.com/","logo":"https://prexhq.com/assets/prex-logo-512.png","email":"contact@prexhq.com","description":"Prex is an AI services company in Kathmandu, Nepal. It checks what AI apps and search engines say about a business (Prex Found), answers customers on WhatsApp in their own language (Prex Assistant) and helps Nepali makers sell to buyers abroad (Prex Export Desk).","address":{"@type":"PostalAddress","addressLocality":"Kathmandu","addressCountry":"NP"},"knowsAbout":["AI visibility","WhatsApp Business","customer messaging","export e-commerce"],"founder":{"@type":"Person","name":"Harish Joshi"},"sameAs":["https://www.facebook.com/profile.php?id=61596306454672","https://www.instagram.com/prex.hq/","https://www.linkedin.com/company/prexhq/","https://x.com/prex_hq","https://www.youtube.com/@prexhq"]}</script>
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://prexhq.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -352,6 +352,32 @@ section{scroll-margin-top:80px}
   .chat{scroll-behavior:auto}
 }
 
+/* Light theme (Dec 2026): white header and page tops, dark text; dark bands stay as night moments */
+.site-header{background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.nav-link,.dd-btn{color:var(--muted)}
+.nav-link:hover,.dd-btn:hover,.dd.open .dd-btn,.nav-link[aria-current=page]{color:var(--ink)}
+.dd-panel{background:var(--white);border:1px solid var(--line);box-shadow:0 18px 40px rgba(11,20,38,.12)}
+.dd-panel a{color:var(--ink)}
+.dd-panel a:hover,.dd-panel a[aria-current=page]{background:var(--pearl)}
+.dd-panel span{color:var(--muted)}
+.dd-panel .all{border-top-color:var(--line);color:var(--deep)}
+.site-header .btn-moon{background:var(--midnight);color:var(--white)}
+.site-header .btn-moon:hover{background:#1B2A4D}
+.menu-btn{border-color:var(--line);color:var(--ink)}
+.page-hero{color:var(--ink);background:var(--white);padding:64px 0 72px;border-bottom:1px solid var(--line)}
+.page-hero .lead-in{color:var(--muted)}
+.page-hero .skyline{display:none}
+.page-hero .btn-moon{background:var(--deep);color:var(--white)}
+.page-hero .btn-moon:hover{background:#2552C9}
+.page-hero .btn-ghost{color:var(--ink);border-color:#C9D3E3}
+.page-hero .btn-ghost:hover{border-color:var(--ink)}
+@media (max-width:1000px){
+  .nav{background:var(--white);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(11,20,38,.08)}
+  .dd-btn{color:var(--muted)}
+  .nav-link{color:var(--ink);border-top-color:var(--line)}
+  .page-hero{padding:44px 0 52px}
+}
+
 .flow{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;position:relative}
 .flow li:not(:last-child)::after{content:"";position:absolute;top:22px;left:52px;right:-22px;height:2px;background:var(--moon);opacity:.7}
 .flow li{position:relative;padding-top:66px}
@@ -415,112 +441,64 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
   .facts-list li{grid-template-columns:minmax(0,1fr);gap:2px}
 }
 
-/* ---------- One night with Prex: auto-playing hero ---------- */
-.story{position:relative;--dawn:0;background:#0B1426}
-.stage{position:relative;height:calc(100svh - 68px);min-height:620px;max-height:1000px;overflow:hidden;color:var(--pearl);
-  background:radial-gradient(900px 520px at 78% 8%,#1C2F5C 0%,rgba(28,47,92,0) 62%),linear-gradient(180deg,#0B1426 0%,#132449 100%)}
-.sky-dawn{position:absolute;inset:0;opacity:var(--dawn);background:linear-gradient(180deg,#22345F 0%,#4B4A79 38%,#B86F6A 70%,#F0A774 100%);pointer-events:none;transition:opacity .9s linear}
-.sun{position:absolute;left:62%;bottom:40px;width:520px;height:520px;margin-left:-260px;border-radius:50%;
-  background:radial-gradient(circle,#FFE2A8 0%,#FFC27A 26%,rgba(255,180,110,.35) 46%,rgba(255,180,110,0) 68%);
-  opacity:var(--dawn);transform:translateY(calc((1 - var(--dawn)) * 260px));pointer-events:none;transition:opacity .9s linear,transform .9s linear}
-.moon3{position:absolute;top:6%;right:3%;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 36% 34%,#FFFFFF,#C9D3E6 70%);
-  box-shadow:0 0 70px 14px rgba(201,211,230,.22);opacity:calc(1 - var(--dawn));transform:translateY(calc(var(--dawn) * 60px));transition:opacity .9s linear,transform .9s linear}
-.stage .skyline{height:200px;z-index:1}
-.stage .skyline .late{opacity:calc(.9 * (1 - var(--dawn)));transition:opacity .9s linear}
-.stage-grid{position:relative;z-index:2;height:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-bottom:86px}
-.hero-copy h1{font-weight:700;font-size:clamp(38px,3.9vw,56px);line-height:1.05;letter-spacing:-.035em;max-width:13em}
-.hero-copy .sub{color:var(--silver);font-size:clamp(17px,1.4vw,19px);max-width:31em;margin-top:20px}
-.hero-copy .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.night-steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:640px}
-.night-steps button{display:block;width:100%;position:relative;text-align:left;background:none;border:0;padding:14px 0 4px;cursor:pointer;color:var(--pearl);font:inherit}
-.night-steps button::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;border-radius:2px;background:rgba(184,194,209,.25)}
-.night-steps .fill{position:absolute;top:0;left:0;height:3px;width:0;border-radius:2px;background:var(--moon)}
-.night-steps b{display:block;font:600 16px/1.2 Sora,sans-serif;opacity:.5;transition:opacity .3s}
-.night-steps span{display:block;font-size:13.5px;line-height:1.35;color:var(--silver);margin-top:4px;opacity:.6;transition:opacity .3s}
-.night-steps button[aria-current=step] b,.night-steps button[aria-current=step] span{opacity:1}
-.night-steps button:hover b{opacity:1}
-.night-ctrl{display:flex;align-items:center;gap:14px;margin-top:12px;min-height:36px}
-.step-caption{display:none;font-size:15px;color:var(--pearl)}
-.pause-btn{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(184,194,209,.3);background:none;color:var(--silver);font-size:13px;cursor:pointer}
-.pause-btn:hover{color:var(--white);border-color:var(--silver)}
-.pause-btn i{width:10px;height:10px;display:inline-block;border-left:3px solid currentColor;border-right:3px solid currentColor}
-.pause-btn[aria-pressed=true] i{width:0;height:0;border-left:9px solid currentColor;border-right:0;border-top:5px solid transparent;border-bottom:5px solid transparent}
-.scroll-cue{position:absolute;left:50%;bottom:22px;z-index:3;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--pearl);text-decoration:none;font-size:13.5px}
-.scroll-cue span{width:38px;height:38px;border-radius:50%;border:1px solid rgba(244,246,251,.45);display:grid;place-items:center;background:rgba(11,20,38,.35)}
-.scroll-cue span::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
-.scroll-cue:hover span{border-color:var(--white)}
-.device{position:relative;display:flex;justify-content:center;align-items:center;height:100%}
-.phone3{position:relative;width:300px;height:580px;max-height:calc(100% - 20px);border-radius:46px;padding:11px;background:linear-gradient(145deg,#2A3756,#0C1324 55%);
-  box-shadow:0 50px 90px rgba(2,6,18,.55),0 0 0 1px rgba(184,194,209,.22),inset 0 0 0 2px rgba(255,255,255,.04);
-  transform:perspective(1600px) rotateY(-12deg) rotateX(3deg)}
-.phone3 .screen{height:100%;border-radius:36px;overflow:hidden;background:#EEF1F7;display:flex;flex-direction:column}
-.phone3 .bar{display:flex;align-items:center;gap:10px;padding:18px 14px 12px;background:#0B1426;color:var(--pearl)}
-.phone3 .bar .avatar{width:34px;height:34px;border-radius:50%;background:var(--night);display:grid;place-items:center;flex:none}
-.phone3 .bar .avatar svg{width:22px;height:auto}
-.phone3 .bar b{display:block;font-size:14px;font-weight:600}
-.phone3 .bar span{display:block;font-size:11.5px;color:var(--silver)}
-.thread3{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:7px;padding:12px 10px 14px;overflow:hidden}
-.b3{display:none;max-width:84%;font-size:13.5px;line-height:1.38;padding:8px 11px 6px;border-radius:14px;color:var(--ink)}
-.b3.on{display:block;animation:pop .35s ease-out}
-.b3 time{display:block;font-size:10.5px;color:var(--muted);text-align:right;margin-top:2px}
-.b3.in{align-self:flex-start;background:var(--white);border-top-left-radius:4px;box-shadow:0 1px 0 rgba(11,20,38,.06)}
-.b3.out{align-self:flex-end;background:var(--bubble);border-top-right-radius:4px}
-.b3.typing3{align-self:flex-end;background:var(--bubble);border-top-right-radius:4px;padding:9px 12px;line-height:0}
-.b3.typing3 svg{width:40px;height:auto}
-.b3.typing3 .m{fill:var(--deep);animation:phase 1.2s ease-in-out infinite}
-.b3.typing3 .m2{animation-delay:.2s}.b3.typing3 .m3{animation-delay:.4s}
-.b3.sys{align-self:center;background:#0B1426;color:var(--pearl);font-size:12px;font-weight:600;border-radius:999px;padding:6px 12px}
-.notif{position:absolute;left:50%;top:20%;width:330px;margin-left:-165px;z-index:3;background:rgba(255,255,255,.96);color:var(--ink);border-radius:20px;padding:16px 18px;
-  box-shadow:0 24px 60px rgba(4,8,20,.35);opacity:0;transform:translateY(-24px) scale(.97);transition:opacity .5s ease,transform .5s ease;pointer-events:none}
-.notif.on{opacity:1;transform:none}
-.notif .from{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted)}
-.notif .from .avatar{width:22px;height:22px;border-radius:50%;background:var(--midnight);display:grid;place-items:center}
-.notif .from .avatar svg{width:15px;height:auto}
-.notif h3{font-size:16.5px;font-weight:600;margin-top:8px;letter-spacing:-.01em}
-.notif dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0 0;font-size:13.5px}
-.notif dt{color:var(--muted)}.notif dd{margin:0;font-weight:500}
-@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
-.three{background:var(--white);padding:110px 0}
-.three h2{font-weight:700;font-size:clamp(32px,4vw,52px);letter-spacing:-.035em;line-height:1.08;max-width:14em}
-.three-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
-.three-grid div{border-top:2px solid var(--midnight);padding-top:22px}
-.three-grid h3{font-weight:600;font-size:21px;letter-spacing:-.01em}
-.three-grid p{color:var(--muted);margin-top:10px}
-.fields{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:64px;padding-top:28px;border-top:1px solid var(--line)}
-.fields span{font-size:15px;color:var(--muted);margin-right:6px}
-.fields a{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;background:var(--pearl)}
-.fields a:hover{border-color:var(--deep)}
+.v3-hero{background:var(--white);color:var(--ink);overflow:hidden}
+.v3-hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:56px;padding-bottom:96px}
+.v3-hero h1{font-weight:700;font-size:clamp(42px,6vw,84px);line-height:1;letter-spacing:-.04em;max-width:10em;overflow-wrap:anywhere}
+.v3-sub{font-size:clamp(19px,1.8vw,22px);color:var(--muted);margin-top:22px}
+.v3-check{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px;max-width:580px;align-items:flex-end}
+.v3-check label{flex:1 1 260px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
+.v3-check input{height:56px;border-radius:16px;border:1.5px solid #C9D3E3;background:#F7F9FC;color:var(--ink);padding:0 16px;font:18px Inter,sans-serif;width:100%}
+.v3-check input:focus{border-color:var(--deep);outline:none;box-shadow:0 0 0 4px rgba(47,95,224,.15)}
+.v3-check .btn{min-height:56px;border-radius:16px;font-size:17px;padding:0 26px}
+.v3-note{margin-top:12px;font-size:14px;color:#6E7B93}
+.v3-art{position:relative;height:460px}
+.v3-moon{position:absolute;left:50%;top:30px;width:300px;height:300px;margin-left:-150px;animation:v3float 7s ease-in-out infinite}
+.v3-sphere{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 34% 30%,#FFFFFF 0%,#E9EEFB 38%,#B9C8F2 72%,#7F98E3 100%);box-shadow:0 40px 80px rgba(47,95,224,.22)}
+.v3-sphere i{position:absolute;border-radius:50%;background:rgba(127,152,227,.26)}
+.v3-shade{position:absolute;inset:-2px;border-radius:50%;background:rgba(11,20,38,.82);transform:translateX(-62%);animation:v3phase 12s ease-in-out infinite}
+.v3-card{position:absolute;right:0;bottom:8px;width:300px;background:var(--white);border:1px solid #E1E7F0;border-radius:22px;padding:20px;box-shadow:0 30px 60px rgba(11,20,38,.14);transform:perspective(900px) rotateY(-14deg) rotateX(6deg)}
+.v3-card small{display:block;font-size:12px;color:#6E7B93}
+.v3-card b{display:block;margin-top:6px;font-family:Sora,sans-serif;font-size:20px;letter-spacing:-.02em}
+.v3-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;font-size:13px;font-weight:600}
+.v3-tags span{border-radius:999px;padding:6px 10px}
+.v3-ok{background:#E8F6EE;color:#1B7A4B}.v3-warn{background:#FFF3DC;color:#8A5300}
+@keyframes v3phase{0%{transform:translateX(-104%)}50%{transform:translateX(0)}100%{transform:translateX(104%)}}
+@keyframes v3float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
 .try-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
 .try h2{font-weight:700;font-size:clamp(32px,4vw,52px);letter-spacing:-.035em;line-height:1.08;max-width:12em}
 .try-note{color:var(--silver);font-size:15px;margin-top:18px}
 .try-note a{color:var(--white);font-weight:600;text-decoration-color:var(--moon);text-underline-offset:3px}
-@media (max-width:900px){
-  .stage{height:auto;min-height:calc(100svh - 68px);max-height:none}
-  .stage-grid{grid-template-columns:minmax(0,1fr);gap:14px;align-items:start;padding-top:28px;padding-bottom:120px}
-  .hero-copy{display:contents}
-  .hero-copy h1{order:1;font-size:clamp(32px,8.4vw,44px)}
-  .night-steps{order:2;gap:6px;margin-top:6px}
-  .night-ctrl{order:3;margin-top:0;min-height:48px}
-  .device{order:4}
-  .hero-copy .sub{order:5;font-size:16px;margin-top:10px}
-  .hero-copy .actions{order:6;margin-top:2px}
-  .night-steps button{padding:10px 0 0}
-  .night-steps b,.night-steps span{display:none}
-  .step-caption{display:block}
-  .device{height:auto}
-  .phone3{width:min(300px,86vw);height:290px;border-radius:32px;padding:8px;transform:none}
-  .phone3 .screen{border-radius:28px}
-  .phone3 .bar{padding:12px 12px 10px}
-  .b3{font-size:12.5px}
-  .notif{width:min(290px,80vw);margin-left:calc(min(290px,80vw) / -2);top:8%}
-  .moon3{display:none}
-  .sun{left:50%}
-  .scroll-cue{display:none}
-  .three-grid,.try-grid{grid-template-columns:minmax(0,1fr)}
-  .try-grid{gap:32px}
-  .three{padding:80px 0}
-}
-@media (prefers-reduced-motion:reduce){.b3.on{animation:none}.notif,.sky-dawn,.sun,.moon3,.stage .skyline .late{transition:none}}
+.v3-band{padding:104px 0}
+.v3-band.pearl{background:var(--pearl)}
+.v3-band.white{background:var(--white)}
+.v3-band h2{font-weight:700;font-size:clamp(34px,4vw,56px);line-height:1.02;letter-spacing:-.035em}
+.v3-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
+.v3-cards a{display:block;background:var(--white);border-radius:26px;padding:30px;color:var(--ink);text-decoration:none;transition:transform .35s ease,box-shadow .35s ease}
+.v3-cards a:hover{transform:perspective(900px) rotateX(5deg) rotateY(-7deg) translateY(-6px);box-shadow:0 24px 48px rgba(11,20,38,.14)}
+.v3-cards svg{width:36px;height:36px;fill:var(--deep);display:block}
+.v3-cards h3{font-weight:700;font-size:30px;letter-spacing:-.03em;margin-top:18px}
+.v3-cards p{font-size:18px;color:var(--muted);margin-top:10px;line-height:1.5}
+.v3-line{position:relative;margin-top:48px}
+.v3-line::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:var(--line)}
+.v3-line ol{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.v3-line li::before{content:"";display:block;width:28px;height:28px;border-radius:50%;background:var(--deep);border:6px solid var(--white);box-sizing:border-box}
+.v3-line b{display:block;margin-top:16px;font-family:Sora,sans-serif;font-size:26px;letter-spacing:-.02em}
+.v3-cap{margin-top:28px;color:#6E7B93}
+.v3-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.v3-nums b{display:block;font-family:Sora,sans-serif;font-weight:700;font-size:72px;letter-spacing:-.04em;line-height:1.05;color:var(--deep)}
+.v3-nums p{font-size:19px;margin-top:8px}
+.v3-src{grid-column:1/-1;font-size:13px;color:#6E7B93}
+.v3-src a{color:#6E7B93}
+.v3-free .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.v3-free h2{font-size:clamp(40px,5vw,72px);line-height:1}
+.v3-free p{font-size:20px;color:var(--muted);margin-top:14px}
+.v3-free .btn{min-height:60px;padding:0 32px;border-radius:999px;font-size:18px}
+@supports (animation-timeline:view()){.v3-rv{animation:v3up linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}
+@keyframes v3up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.v3-moon,.v3-shade,.v3-rv{animation:none}.v3-cards a{transition:none}.v3-cards a:hover{transform:none}}
+@media (max-width:900px){.try-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media (max-width:1000px){.v3-hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:40px;padding-bottom:64px}.v3-art{height:380px;max-width:460px;width:100%;margin:0 auto}.v3-cards,.v3-nums{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.v3-line ol{grid-template-columns:minmax(0,1fr)}.v3-line::before{display:none}.v3-band{padding:72px 0}.v3-art{height:320px}.v3-moon{width:220px;height:220px;margin-left:-110px}.v3-card{width:250px}}
 </style>
 </head>
 <body>
@@ -528,11 +506,12 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Prex home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-60.5 -708.9 3868.5 1129.8" role="img" aria-label="Prex"><g transform="translate(-73.81 -795.97) scale(12.3016)" fill="#5B8CFF"><path fill-rule="evenodd" d="M37 12H83A31 31 0 0 1 83 74H37A31 31 0 0 1 37 12ZM27 33A10 10 0 0 1 27 53ZM46 43A14 14 0 1 0 74 43A14 14 0 1 0 46 43ZM93 33A10 10 0 0 0 93 53Z"/><path d="M22 62Q24 84 10 94Q36 92 50 72Z"/></g><path fill="#F4F6FB" transform="translate(1517.48 0)" d="M73 200V-548H200V-311L183 -312Q187 -394 217.0 -450.5Q247 -507 298.0 -535.5Q349 -564 413 -564Q470 -564 516.5 -543.0Q563 -522 596.5 -484.5Q630 -447 647.5 -396.5Q665 -346 665 -286V-263Q665 -204 648.0 -152.5Q631 -101 598.5 -63.0Q566 -25 519.5 -3.5Q473 18 413 18Q351 18 301.5 -7.5Q252 -33 222.0 -85.5Q192 -138 189 -219L233 -159V200ZM368 -116Q409 -116 439.5 -136.0Q470 -156 487.0 -192.0Q504 -228 504 -275Q504 -322 487.0 -357.0Q470 -392 440.0 -411.5Q410 -431 368 -431Q332 -431 300.0 -414.0Q268 -397 248.5 -365.5Q229 -334 229 -289V-252Q229 -209 249.5 -178.5Q270 -148 302.0 -132.0Q334 -116 368 -116ZM741 0V-548H868V-313H865Q865 -429 914.5 -492.0Q964 -555 1058 -555H1079V-417H1039Q973 -417 937.0 -381.5Q901 -346 901 -279V0ZM1375 19Q1305 19 1251.5 -5.0Q1198 -29 1162.5 -69.5Q1127 -110 1108.5 -160.5Q1090 -211 1090 -264V-284Q1090 -339 1108.5 -389.5Q1127 -440 1162.0 -480.0Q1197 -520 1249.5 -543.5Q1302 -567 1369 -567Q1457 -567 1517.5 -527.5Q1578 -488 1610.0 -424.5Q1642 -361 1642 -286V-232H1157V-323H1545L1493 -281Q1493 -330 1479.0 -365.0Q1465 -400 1437.5 -418.5Q1410 -437 1369 -437Q1327 -437 1298.0 -418.0Q1269 -399 1254.0 -362.5Q1239 -326 1239 -273Q1239 -224 1253.0 -187.5Q1267 -151 1297.0 -131.0Q1327 -111 1375 -111Q1419 -111 1447.0 -128.0Q1475 -145 1485 -170H1632Q1620 -115 1585.0 -72.0Q1550 -29 1497.0 -5.0Q1444 19 1375 19ZM1649 0 1819 -294 1815 -269 1655 -548H1828L1927 -362H1943L2036 -548H2199L2046 -267L2050 -288L2230 0H2056L1938 -199H1922L1811 0Z"/></svg></a>
+    <a class="logo" href="/" aria-label="Prex home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-60.5 -708.9 3868.5 1129.8" role="img" aria-label="Prex"><g transform="translate(-73.81 -795.97) scale(12.3016)" fill="#2F5FE0"><path fill-rule="evenodd" d="M37 12H83A31 31 0 0 1 83 74H37A31 31 0 0 1 37 12ZM27 33A10 10 0 0 1 27 53ZM46 43A14 14 0 1 0 74 43A14 14 0 1 0 46 43ZM93 33A10 10 0 0 0 93 53Z"/><path d="M22 62Q24 84 10 94Q36 92 50 72Z"/></g><path fill="#0B1426" transform="translate(1517.48 0)" d="M73 200V-548H200V-311L183 -312Q187 -394 217.0 -450.5Q247 -507 298.0 -535.5Q349 -564 413 -564Q470 -564 516.5 -543.0Q563 -522 596.5 -484.5Q630 -447 647.5 -396.5Q665 -346 665 -286V-263Q665 -204 648.0 -152.5Q631 -101 598.5 -63.0Q566 -25 519.5 -3.5Q473 18 413 18Q351 18 301.5 -7.5Q252 -33 222.0 -85.5Q192 -138 189 -219L233 -159V200ZM368 -116Q409 -116 439.5 -136.0Q470 -156 487.0 -192.0Q504 -228 504 -275Q504 -322 487.0 -357.0Q470 -392 440.0 -411.5Q410 -431 368 -431Q332 -431 300.0 -414.0Q268 -397 248.5 -365.5Q229 -334 229 -289V-252Q229 -209 249.5 -178.5Q270 -148 302.0 -132.0Q334 -116 368 -116ZM741 0V-548H868V-313H865Q865 -429 914.5 -492.0Q964 -555 1058 -555H1079V-417H1039Q973 -417 937.0 -381.5Q901 -346 901 -279V0ZM1375 19Q1305 19 1251.5 -5.0Q1198 -29 1162.5 -69.5Q1127 -110 1108.5 -160.5Q1090 -211 1090 -264V-284Q1090 -339 1108.5 -389.5Q1127 -440 1162.0 -480.0Q1197 -520 1249.5 -543.5Q1302 -567 1369 -567Q1457 -567 1517.5 -527.5Q1578 -488 1610.0 -424.5Q1642 -361 1642 -286V-232H1157V-323H1545L1493 -281Q1493 -330 1479.0 -365.0Q1465 -400 1437.5 -418.5Q1410 -437 1369 -437Q1327 -437 1298.0 -418.0Q1269 -399 1254.0 -362.5Q1239 -326 1239 -273Q1239 -224 1253.0 -187.5Q1267 -151 1297.0 -131.0Q1327 -111 1375 -111Q1419 -111 1447.0 -128.0Q1475 -145 1485 -170H1632Q1620 -115 1585.0 -72.0Q1550 -29 1497.0 -5.0Q1444 19 1375 19ZM1649 0 1819 -294 1815 -269 1655 -548H1828L1927 -362H1943L2036 -548H2199L2046 -267L2050 -288L2230 0H2056L1938 -199H1922L1811 0Z"/></svg></a>
     <nav class="nav" id="site-nav" aria-label="Main">
       <div class="dd">
         <button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-product">Product</button>
         <div class="dd-panel" id="dd-product">
+          <a href="/found/"><b>Free AI check</b><span>What AI apps and search engines say about you</span></a>
           <a href="/how-it-works/"><b>How it works</b><span>From first message to booked visit</span></a>
           <a href="/#try"><b>Try the demo</b><span>Be the customer and see Prex reply</span></a>
           <a href="/trust/"><b>Trust and security</b><span>How Prex decides, and what we keep</span></a>
@@ -579,64 +558,48 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
 </header>
 
 <main id="main">
-
-<section class="story" id="story" aria-labelledby="hero-title">
-  <p class="sr">One night with Prex. At 11:47 pm a buyer asks a property business about a 2-bedroom flat. Three seconds later Prex answers on the business's WhatsApp number, asks whether they are buying or renting, and books a viewing for Saturday at 11:00. At 7:30 am the agent, Sam, gets the lead summary with the whole chat attached.</p>
-  <div class="stage">
-    <div class="sky-dawn" aria-hidden="true"></div>
-    <div class="sun" aria-hidden="true"></div>
-    <div class="moon3" aria-hidden="true"></div>
-    <div class="wrap stage-grid">
-      <div class="hero-copy">
-        <h1 id="hero-title">Customers message at midnight. Prex answers in seconds.</h1>
-        <p class="sub">An AI assistant on your business's WhatsApp that replies, books the next step and hands every lead to your team.</p>
-        <div class="actions"><a class="btn btn-moon" href="mailto:contact@prexhq.com?subject=Free%20pilot%20request&amp;body=Business%20name%3A%0AField%20%28property%2C%20clinic%2C%20consultancy%20or%20other%29%3A%0ACity%20and%20country%3A%0ARoughly%20how%20many%20enquiries%20you%20get%20each%20week%3A%0A%0APaste%20up%20to%2020%20recent%20customer%20questions%20below.%20Please%20remove%20names%20and%20phone%20numbers%20first.%0A%0A">Get a free pilot</a><a class="btn btn-ghost" href="#try">Try the demo</a></div>
-        <ol class="night-steps" aria-label="One night with Prex">
-          <li><button type="button" data-at="0" aria-current=step><i class="fill" aria-hidden="true"></i><b>11:47 pm</b><span>A buyer asks about your flat</span></button></li>
-          <li><button type="button" data-at="0.18"><i class="fill" aria-hidden="true"></i><b>3 seconds later</b><span>Prex answers on WhatsApp</span></button></li>
-          <li><button type="button" data-at="0.46"><i class="fill" aria-hidden="true"></i><b>11:49 pm</b><span>The viewing is booked</span></button></li>
-          <li><button type="button" data-at="0.66"><i class="fill" aria-hidden="true"></i><b>7:30 am</b><span>Your team gets the lead</span></button></li>
-        </ol>
-        <div class="night-ctrl"><button class="pause-btn" type="button" aria-pressed="false"><i aria-hidden="true"></i><span>Pause</span></button><p class="step-caption" aria-hidden="true">11:47 pm: A buyer asks about your flat</p></div>
+  <section class="v3-hero" aria-labelledby="v3-title">
+    <div class="wrap">
+      <div>
+        <h1 id="v3-title"><span id="v3-name">Your business</span>, according to AI.</h1>
+        <p class="v3-sub">Right? Wrong? Missing? We check for free.</p>
+        <form class="v3-check" id="v3-check" action="https://wa.me/9779767594890" method="get" target="_blank">
+          <label for="v3-biz">Your business name<input id="v3-biz" name="text" type="text" maxlength="40" autocomplete="organization" placeholder="Hilltop Homestay"></label>
+          <button class="btn btn-deep" type="submit">Check my business, free</button>
+        </form>
+        <p class="v3-note">First 10 businesses. Report in about 3 days. Opens WhatsApp.</p>
       </div>
-      <div class="device">
-        <div class="phone3" role="img" aria-label="A WhatsApp chat in which Prex answers a buyer at 11:47 pm and books a viewing for Saturday at 11:00">
-          <div class="screen">
-            <div class="bar"><span class="avatar" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="4 10 112 86" aria-hidden="true" focusable="false"><g fill="#5B8CFF"><path fill-rule="evenodd" d="M37 12H83A31 31 0 0 1 83 74H37A31 31 0 0 1 37 12ZM27 33A10 10 0 0 1 27 53ZM46 43A14 14 0 1 0 74 43A14 14 0 1 0 46 43ZM93 33A10 10 0 0 0 93 53Z"/><path d="M22 62Q24 84 10 94Q36 92 50 72Z"/></g></svg></span><div><b>Your property business</b><span>Assistant by Prex</span></div></div>
-            <div class="thread3">
-            <div class="b3 in on" data-at="0">Hi! Is the 2-bedroom flat from your ad still available?<time>23:47</time></div>
-            <div class="b3 typing3" data-at="0.05" data-until="0.18" aria-hidden="true"><svg viewBox="20 27 80 32" aria-hidden="true" focusable="false"><path class="m m1" d="M27 33A10 10 0 0 1 27 53Z"/><circle class="m m2" cx="60" cy="43" r="14"/><path class="m m3" d="M93 33A10 10 0 0 0 93 53Z"/></svg></div>
-            <div class="b3 out" data-at="0.18">Hi! Yes, it's available: 2 bedrooms, 2 bathrooms, near the city centre. Are you buying or renting?<time>23:47</time></div>
-            <div class="b3 in" data-at="0.27">Buying, hopefully this month.<time>23:48</time></div>
-            <div class="b3 out" data-at="0.35">Great. Can I book you a viewing: Saturday 11:00 or Sunday 16:00?<time>23:48</time></div>
-            <div class="b3 in" data-at="0.46">Saturday 11:00<time>23:49</time></div>
-            <div class="b3 out" data-at="0.54">You're booked for Saturday at 11:00. Sam from our team will message you in the morning.<time>23:49</time></div>
-            <div class="b3 sys" data-at="0.6">Lead sent to Sam</div>
-            </div>
-          </div>
-        </div>
-        <div class="notif" aria-hidden="true">
-          <div class="from"><span class="avatar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="4 10 112 86" aria-hidden="true" focusable="false"><g fill="#5B8CFF"><path fill-rule="evenodd" d="M37 12H83A31 31 0 0 1 83 74H37A31 31 0 0 1 37 12ZM27 33A10 10 0 0 1 27 53ZM46 43A14 14 0 1 0 74 43A14 14 0 1 0 46 43ZM93 33A10 10 0 0 0 93 53Z"/><path d="M22 62Q24 84 10 94Q36 92 50 72Z"/></g></svg></span>Prex, 7:30 am</div>
-          <h3>New lead for Sam</h3>
-          <dl><dt>Who</dt><dd>Sara, buying this month</dd><dt>Wants</dt><dd>2-bedroom flat</dd><dt>Viewing</dt><dd>Saturday, 11:00</dd></dl>
-        </div>
+      <div class="v3-art" aria-hidden="true">
+        <div class="v3-moon"><div class="v3-sphere"><i style="left:22%;top:28%;width:46px;height:46px"></i><i style="left:58%;top:56%;width:30px;height:30px"></i><i style="left:40%;top:70%;width:18px;height:18px"></i><div class="v3-shade"></div></div></div>
+        <div class="v3-card"><small>Example AI answer</small><b>Hilltop Homestay, Bandipur</b><div class="v3-tags"><span class="v3-ok">Phone correct</span><span class="v3-warn">Hours missing</span></div></div>
       </div>
     </div>
-    <a class="scroll-cue" href="#three-title"><span aria-hidden="true"></span>What Prex does</a>
-    <svg class="skyline" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><rect class="b" x="0" y="37" width="84" height="183"/><rect class="w" x="23" y="49" width="6" height="8"/><rect class="w" x="9" y="65" width="6" height="8"/><rect class="w" x="37" y="65" width="6" height="8"/><rect class="w" x="51" y="97" width="6" height="8"/><rect class="w" x="65" y="97" width="6" height="8"/><rect class="w" x="9" y="129" width="6" height="8"/><rect class="w" x="23" y="129" width="6" height="8"/><rect class="w" x="37" y="129" width="6" height="8"/><rect class="w late" x="51" y="129" width="6" height="8"/><rect class="w" x="65" y="129" width="6" height="8"/><rect class="w" x="65" y="145" width="6" height="8"/><rect class="w" x="9" y="161" width="6" height="8"/><rect class="w late" x="51" y="161" width="6" height="8"/><rect class="w" x="9" y="177" width="6" height="8"/><rect class="w" x="23" y="177" width="6" height="8"/><rect class="w" x="37" y="177" width="6" height="8"/><rect class="w" x="51" y="177" width="6" height="8"/><rect class="w late" x="65" y="177" width="6" height="8"/><rect class="w" x="23" y="193" width="6" height="8"/><rect class="w" x="51" y="193" width="6" height="8"/><rect class="w" x="51" y="209" width="6" height="8"/><rect class="b" x="88" y="77" width="54" height="143"/><rect class="w" x="125" y="89" width="6" height="8"/><rect class="w" x="97" y="105" width="6" height="8"/><rect class="w" x="111" y="105" width="6" height="8"/><rect class="w" x="125" y="105" width="6" height="8"/><rect class="w" x="111" y="121" width="6" height="8"/><rect class="w" x="111" y="137" width="6" height="8"/><rect class="w" x="97" y="153" width="6" height="8"/><rect class="w" x="125" y="153" width="6" height="8"/><rect class="w" x="111" y="169" width="6" height="8"/><rect class="w" x="125" y="169" width="6" height="8"/><rect class="w" x="111" y="201" width="6" height="8"/><rect class="b" x="142" y="119" width="54" height="101"/><rect class="w" x="151" y="131" width="6" height="8"/><rect class="w" x="151" y="147" width="6" height="8"/><rect class="w" x="165" y="147" width="6" height="8"/><rect class="w" x="179" y="147" width="6" height="8"/><rect class="w" x="165" y="163" width="6" height="8"/><rect class="w" x="151" y="211" width="6" height="8"/><rect class="w" x="165" y="211" width="6" height="8"/><rect class="b" x="196" y="108" width="110" height="112"/><rect class="w" x="275" y="120" width="6" height="8"/><rect class="w" x="289" y="120" width="6" height="8"/><rect class="w" x="205" y="136" width="6" height="8"/><rect class="w" x="233" y="136" width="6" height="8"/><rect class="w" x="261" y="152" width="6" height="8"/><rect class="w" x="219" y="168" width="6" height="8"/><rect class="w" x="233" y="168" width="6" height="8"/><rect class="w" x="275" y="168" width="6" height="8"/><rect class="w" x="205" y="184" width="6" height="8"/><rect class="w" x="219" y="184" width="6" height="8"/><rect class="w" x="233" y="184" width="6" height="8"/><rect class="w" x="275" y="184" width="6" height="8"/><rect class="w" x="289" y="184" width="6" height="8"/><rect class="b" x="314" y="77" width="70" height="143"/><rect class="w late" x="323" y="89" width="6" height="8"/><rect class="w" x="351" y="105" width="6" height="8"/><rect class="w" x="351" y="185" width="6" height="8"/><rect class="b" x="392" y="38" width="84" height="182"/><rect class="w" x="401" y="50" width="6" height="8"/><rect class="w late" x="429" y="50" width="6" height="8"/><rect class="w" x="401" y="66" width="6" height="8"/><rect class="w" x="401" y="82" width="6" height="8"/><rect class="w late" x="415" y="82" width="6" height="8"/><rect class="w" x="457" y="82" width="6" height="8"/><rect class="w" x="401" y="98" width="6" height="8"/><rect class="w" x="429" y="114" width="6" height="8"/><rect class="w" x="401" y="146" width="6" height="8"/><rect class="w" x="415" y="162" width="6" height="8"/><rect class="w" x="429" y="162" width="6" height="8"/><rect class="w" x="457" y="162" width="6" height="8"/><rect class="w" x="401" y="178" width="6" height="8"/><rect class="w" x="443" y="194" width="6" height="8"/><rect class="w late" x="457" y="194" width="6" height="8"/><rect class="w" x="415" y="210" width="6" height="8"/><rect class="b" x="476" y="122" width="110" height="98"/><rect class="w" x="485" y="134" width="6" height="8"/><rect class="w" x="513" y="134" width="6" height="8"/><rect class="w" x="569" y="134" width="6" height="8"/><rect class="w" x="485" y="150" width="6" height="8"/><rect class="w" x="541" y="150" width="6" height="8"/><rect class="w" x="555" y="150" width="6" height="8"/><rect class="w" x="485" y="166" width="6" height="8"/><rect class="w" x="541" y="166" width="6" height="8"/><rect class="w" x="555" y="166" width="6" height="8"/><rect class="w" x="541" y="182" width="6" height="8"/><rect class="w" x="485" y="198" width="6" height="8"/><rect class="w" x="555" y="198" width="6" height="8"/><rect class="b" x="586" y="28" width="84" height="192"/><rect class="w" x="637" y="40" width="6" height="8"/><rect class="w" x="637" y="56" width="6" height="8"/><rect class="w" x="637" y="88" width="6" height="8"/><rect class="w late" x="637" y="104" width="6" height="8"/><rect class="w" x="595" y="120" width="6" height="8"/><rect class="w" x="623" y="120" width="6" height="8"/><rect class="w" x="595" y="136" width="6" height="8"/><rect class="w" x="609" y="136" width="6" height="8"/><rect class="w" x="651" y="152" width="6" height="8"/><rect class="w" x="595" y="168" width="6" height="8"/><rect class="w" x="623" y="168" width="6" height="8"/><rect class="w" x="623" y="200" width="6" height="8"/><rect class="b" x="674" y="29" width="96" height="191"/><rect class="b" x="719" y="15" width="6" height="14"/><rect class="w late" x="725" y="41" width="6" height="8"/><rect class="w" x="753" y="57" width="6" height="8"/><rect class="w" x="739" y="73" width="6" height="8"/><rect class="w" x="683" y="89" width="6" height="8"/><rect class="w" x="683" y="105" width="6" height="8"/><rect class="w" x="725" y="105" width="6" height="8"/><rect class="w late" x="753" y="105" width="6" height="8"/><rect class="w" x="683" y="121" width="6" height="8"/><rect class="w" x="697" y="121" width="6" height="8"/><rect class="w" x="683" y="137" width="6" height="8"/><rect class="w" x="711" y="137" width="6" height="8"/><rect class="w" x="739" y="137" width="6" height="8"/><rect class="w" x="753" y="137" width="6" height="8"/><rect class="w" x="753" y="153" width="6" height="8"/><rect class="w" x="683" y="169" width="6" height="8"/><rect class="w" x="697" y="185" width="6" height="8"/><rect class="w" x="711" y="201" width="6" height="8"/><rect class="w" x="753" y="201" width="6" height="8"/><rect class="b" x="770" y="134" width="62" height="86"/><rect class="w" x="779" y="146" width="6" height="8"/><rect class="w" x="793" y="162" width="6" height="8"/><rect class="w late" x="793" y="178" width="6" height="8"/><rect class="w" x="807" y="178" width="6" height="8"/><rect class="w" x="779" y="210" width="6" height="8"/><rect class="b" x="832" y="138" width="126" height="82"/><rect class="w late" x="841" y="150" width="6" height="8"/><rect class="w" x="911" y="150" width="6" height="8"/><rect class="w" x="925" y="150" width="6" height="8"/><rect class="w" x="939" y="150" width="6" height="8"/><rect class="w" x="841" y="166" width="6" height="8"/><rect class="w" x="855" y="166" width="6" height="8"/><rect class="w" x="897" y="166" width="6" height="8"/><rect class="w" x="925" y="166" width="6" height="8"/><rect class="w" x="939" y="166" width="6" height="8"/><rect class="w" x="883" y="182" width="6" height="8"/><rect class="w" x="925" y="182" width="6" height="8"/><rect class="w" x="939" y="182" width="6" height="8"/><rect class="w" x="911" y="198" width="6" height="8"/><rect class="b" x="958" y="53" width="126" height="167"/><rect class="w" x="967" y="65" width="6" height="8"/><rect class="w" x="1023" y="65" width="6" height="8"/><rect class="w" x="1037" y="65" width="6" height="8"/><rect class="w" x="1065" y="65" width="6" height="8"/><rect class="w" x="981" y="81" width="6" height="8"/><rect class="w" x="1051" y="81" width="6" height="8"/><rect class="w" x="1065" y="81" width="6" height="8"/><rect class="w" x="967" y="97" width="6" height="8"/><rect class="w" x="1009" y="97" width="6" height="8"/><rect class="w" x="1065" y="97" width="6" height="8"/><rect class="w" x="967" y="113" width="6" height="8"/><rect class="w" x="995" y="113" width="6" height="8"/><rect class="w" x="1009" y="113" width="6" height="8"/><rect class="w" x="1037" y="113" width="6" height="8"/><rect class="w" x="1051" y="113" width="6" height="8"/><rect class="w" x="981" y="129" width="6" height="8"/><rect class="w" x="995" y="129" width="6" height="8"/><rect class="w" x="1037" y="129" width="6" height="8"/><rect class="w" x="1051" y="129" width="6" height="8"/><rect class="w" x="1065" y="129" width="6" height="8"/><rect class="w late" x="1023" y="145" width="6" height="8"/><rect class="w" x="1037" y="145" width="6" height="8"/><rect class="w" x="1051" y="145" width="6" height="8"/><rect class="w" x="1023" y="161" width="6" height="8"/><rect class="w" x="1009" y="193" width="6" height="8"/><rect class="w" x="967" y="209" width="6" height="8"/><rect class="w late" x="1023" y="209" width="6" height="8"/><rect class="b" x="1092" y="57" width="126" height="163"/><rect class="b" x="1152" y="43" width="6" height="14"/><rect class="w" x="1185" y="69" width="6" height="8"/><rect class="w" x="1101" y="85" width="6" height="8"/><rect class="w" x="1129" y="85" width="6" height="8"/><rect class="w" x="1143" y="85" width="6" height="8"/><rect class="w" x="1185" y="85" width="6" height="8"/><rect class="w" x="1101" y="101" width="6" height="8"/><rect class="w" x="1129" y="101" width="6" height="8"/><rect class="w" x="1157" y="101" width="6" height="8"/><rect class="w" x="1199" y="101" width="6" height="8"/><rect class="w" x="1115" y="117" width="6" height="8"/><rect class="w" x="1115" y="133" width="6" height="8"/><rect class="w" x="1129" y="133" width="6" height="8"/><rect class="w" x="1143" y="133" width="6" height="8"/><rect class="w" x="1115" y="149" width="6" height="8"/><rect class="w" x="1171" y="149" width="6" height="8"/><rect class="w" x="1185" y="149" width="6" height="8"/><rect class="w" x="1199" y="149" width="6" height="8"/><rect class="w" x="1143" y="165" width="6" height="8"/><rect class="w late" x="1185" y="165" width="6" height="8"/><rect class="w" x="1199" y="165" width="6" height="8"/><rect class="w late" x="1101" y="181" width="6" height="8"/><rect class="w" x="1115" y="181" width="6" height="8"/><rect class="w" x="1129" y="181" width="6" height="8"/><rect class="w" x="1143" y="181" width="6" height="8"/><rect class="w" x="1185" y="181" width="6" height="8"/><rect class="w" x="1199" y="181" width="6" height="8"/><rect class="w" x="1171" y="197" width="6" height="8"/><rect class="w" x="1199" y="213" width="6" height="8"/><rect class="b" x="1218" y="73" width="110" height="147"/><rect class="w" x="1255" y="85" width="6" height="8"/><rect class="w late" x="1311" y="101" width="6" height="8"/><rect class="w" x="1241" y="133" width="6" height="8"/><rect class="w" x="1269" y="149" width="6" height="8"/><rect class="w" x="1227" y="165" width="6" height="8"/><rect class="w" x="1283" y="165" width="6" height="8"/><rect class="w late" x="1311" y="165" width="6" height="8"/><rect class="w" x="1311" y="181" width="6" height="8"/><rect class="w" x="1241" y="197" width="6" height="8"/><rect class="w" x="1255" y="197" width="6" height="8"/><rect class="w" x="1311" y="197" width="6" height="8"/><rect class="w" x="1227" y="213" width="6" height="8"/><rect class="w" x="1241" y="213" width="6" height="8"/><rect class="w" x="1255" y="213" width="6" height="8"/><rect class="w late" x="1269" y="213" width="6" height="8"/><rect class="b" x="1332" y="135" width="126" height="85"/><rect class="w" x="1341" y="147" width="6" height="8"/><rect class="w" x="1355" y="147" width="6" height="8"/><rect class="w late" x="1383" y="147" width="6" height="8"/><rect class="w" x="1411" y="147" width="6" height="8"/><rect class="w" x="1341" y="179" width="6" height="8"/><rect class="w" x="1383" y="179" width="6" height="8"/><rect class="w" x="1411" y="179" width="6" height="8"/><rect class="w late" x="1355" y="195" width="6" height="8"/><rect class="w" x="1383" y="195" width="6" height="8"/><rect class="w late" x="1425" y="195" width="6" height="8"/><rect class="w late" x="1341" y="211" width="6" height="8"/><rect class="w" x="1355" y="211" width="6" height="8"/><rect class="w" x="1397" y="211" width="6" height="8"/><rect class="w" x="1411" y="211" width="6" height="8"/></svg>
-  </div>
-</section>
-<section class="three" aria-labelledby="three-title">
-  <div class="wrap">
-    <h2 id="three-title">Three things Prex does, every time.</h2>
-    <div class="three-grid">
-      <div><h3>Answers in seconds</h3><p>On your business's own WhatsApp number, day and night, in your customer's language.</p></div>
-      <div><h3>Only what you approved</h3><p>Prices, availability and promises come only from your facts. Anything else goes to your team.</p></div>
-      <div><h3>Every lead handed over</h3><p>A short summary reaches the right person, with the whole chat attached.</p></div>
+  </section>
+  <section class="v3-band pearl" aria-labelledby="v3-three">
+    <div class="wrap">
+      <h2 id="v3-three" class="v3-rv">Three moons. Three promises.</h2>
+      <div class="v3-cards">
+        <a class="v3-rv" href="/found/"><svg viewBox="18 29 28 28" aria-hidden="true" focusable="false"><path d="M27 33A10 10 0 0 1 27 53Z"/></svg><h3>Find you.</h3><p>We fix what AI apps say about you.</p></a>
+        <a class="v3-rv" href="/how-it-works/"><svg viewBox="46 29 28 28" aria-hidden="true" focusable="false"><circle cx="60" cy="43" r="14"/></svg><h3>Ask you.</h3><p>WhatsApp replies in your customer's language.</p></a>
+        <a class="v3-rv" href="/export/"><svg viewBox="74 29 28 28" aria-hidden="true" focusable="false"><path d="M93 33A10 10 0 0 0 93 53Z"/></svg><h3>Buy from you.</h3><p>Export Desk sells Nepali products abroad.</p></a>
+      </div>
     </div>
-    <div class="fields"><span>Built for</span><a href="/property/">Property</a><a href="/clinics/">Clinics</a><a href="/education/">Education</a><a href="/export/">Exporters</a><a href="/industries/">More industries</a></div>
-  </div>
-</section>
+  </section>
+  <section class="v3-band white" aria-labelledby="v3-morning">
+    <div class="wrap">
+      <h2 id="v3-morning" class="v3-rv">Berlin, 08:12. Bandipur, 13:05.</h2>
+      <div class="v3-line v3-rv"><ol><li><b>Found by AI.</b></li><li><b>Asked in German.</b></li><li><b>Booked in Nepali.</b></li></ol></div>
+      <p class="v3-cap v3-rv">An example of one guest's morning.</p>
+    </div>
+  </section>
+  <section class="v3-band pearl" aria-label="Why it matters">
+    <div class="wrap v3-nums">
+      <div class="v3-rv"><b>52%</b><p>use AI to research local businesses.</p></div>
+      <div class="v3-rv"><b>67%</b><p>have been told something wrong.</p></div>
+      <div class="v3-rv"><b>54%</b><p>of travellers plan with AI.</p></div>
+      <p class="v3-src">US and global studies, 2026: <a href="https://searchengineland.com/ai-usage-surges-6x-for-local-search-fragmenting-the-digital-ecosystem-492614" rel="noopener">SOCi Local Discovery Index</a>; <a href="https://www.hospitalitynet.org/news/4134522/new-research-reveals-travelers-are-two-years-ahead-of-the-travel-industry-on-ai" rel="noopener">Mindtrip, Sabre, Sojern and MMGY</a>. We're measuring Nepal ourselves.</p>
+    </div>
+  </section>
   <section class="band night try" id="try" aria-labelledby="try-title">
     <div class="wrap try-grid">
       <div>
@@ -667,43 +630,13 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
       </div>
     </div>
   </section>
-<section class="band night offer" id="pilot" aria-labelledby="offer-title">
+  <section class="v3-band white v3-free" aria-labelledby="v3-free">
     <div class="wrap">
-      <div>
-        <div class="phases" aria-hidden="true"><svg viewBox="20 27 80 32" aria-hidden="true" focusable="false" fill="#5B8CFF"><path d="M27 33A10 10 0 0 1 27 53Z"/><circle cx="60" cy="43" r="14"/><path d="M93 33A10 10 0 0 0 93 53Z"/></svg></div>
-        <h2 id="offer-title">See it on your own customers, free</h2>
-        <p class="intro">Prex launches on 30 November. Before you decide anything, we'll show you how it would have answered your real enquiries.</p>
-      </div>
-      <div class="offer-cards">
-        <div class="offer-card">
-          <h3>Free pilot</h3>
-          <ol>
-            <li>Send us up to 20 recent customer questions, with names and numbers removed.</li>
-            <li>Within two working days, we show you how Prex would have answered each one.</li>
-            <li>You decide. No cost and no commitment.</li>
-          </ol>
-          <a class="btn btn-moon" href="mailto:contact@prexhq.com?subject=Free%20pilot%20request&amp;body=Business%20name%3A%0AField%20%28property%2C%20clinic%2C%20consultancy%20or%20other%29%3A%0ACity%20and%20country%3A%0ARoughly%20how%20many%20enquiries%20you%20get%20each%20week%3A%0A%0APaste%20up%20to%2020%20recent%20customer%20questions%20below.%20Please%20remove%20names%20and%20phone%20numbers%20first.%0A%0A">Get a free pilot</a>
-        </div>
-        <div class="offer-card">
-          <h3>Founding clients</h3>
-          <p>The first five businesses get setup free and their first month free. After that, a simple monthly plan, agreed with you before anything is charged.</p>
-          <a class="btn btn-ghost" href="mailto:contact@prexhq.com?subject=Founding%20client%20enquiry&amp;body=Business%20name%3A%0AWebsite%20or%20Instagram%3A%0AWhat%20you%20sell%3A%0ACity%3A%0A">Become a founding client</a>
-        </div>
-      </div>
+      <div class="v3-rv"><h2 id="v3-free">Free first.</h2><p>AI check. Then a pilot. Then a plan in writing.</p></div>
+      <a class="btn btn-deep v3-rv" href="#v3-biz">Check my business, free</a>
     </div>
   </section>
-<section class="band night closing" aria-labelledby="closing-title">
-    <div class="wrap">
-      <div class="phases" aria-hidden="true"><svg viewBox="20 27 80 32" aria-hidden="true" focusable="false" fill="#5B8CFF"><path d="M27 33A10 10 0 0 1 27 53Z"/><circle cx="60" cy="43" r="14"/><path d="M93 33A10 10 0 0 0 93 53Z"/></svg></div>
-      <h2 id="closing-title">Your next customer is already typing.</h2>
-      <p class="intro">Make sure someone answers.</p>
-      <div class="actions">
-        <a class="btn btn-moon" href="mailto:contact@prexhq.com?subject=Free%20pilot%20request&amp;body=Business%20name%3A%0AField%20%28property%2C%20clinic%2C%20consultancy%20or%20other%29%3A%0ACity%20and%20country%3A%0ARoughly%20how%20many%20enquiries%20you%20get%20each%20week%3A%0A%0APaste%20up%20to%2020%20recent%20customer%20questions%20below.%20Please%20remove%20names%20and%20phone%20numbers%20first.%0A%0A">Get a free pilot</a>
-        <a class="btn btn-ghost" href="#try">Try the demo again</a>
-      </div>
-    </div>
-    <svg class="skyline" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><rect class="b" x="0" y="37" width="84" height="183"/><rect class="w" x="23" y="49" width="6" height="8"/><rect class="w" x="9" y="65" width="6" height="8"/><rect class="w" x="37" y="65" width="6" height="8"/><rect class="w" x="51" y="97" width="6" height="8"/><rect class="w" x="65" y="97" width="6" height="8"/><rect class="w" x="9" y="129" width="6" height="8"/><rect class="w" x="23" y="129" width="6" height="8"/><rect class="w" x="37" y="129" width="6" height="8"/><rect class="w late" x="51" y="129" width="6" height="8"/><rect class="w" x="65" y="129" width="6" height="8"/><rect class="w" x="65" y="145" width="6" height="8"/><rect class="w" x="9" y="161" width="6" height="8"/><rect class="w late" x="51" y="161" width="6" height="8"/><rect class="w" x="9" y="177" width="6" height="8"/><rect class="w" x="23" y="177" width="6" height="8"/><rect class="w" x="37" y="177" width="6" height="8"/><rect class="w" x="51" y="177" width="6" height="8"/><rect class="w late" x="65" y="177" width="6" height="8"/><rect class="w" x="23" y="193" width="6" height="8"/><rect class="w" x="51" y="193" width="6" height="8"/><rect class="w" x="51" y="209" width="6" height="8"/><rect class="b" x="88" y="77" width="54" height="143"/><rect class="w" x="125" y="89" width="6" height="8"/><rect class="w" x="97" y="105" width="6" height="8"/><rect class="w" x="111" y="105" width="6" height="8"/><rect class="w" x="125" y="105" width="6" height="8"/><rect class="w" x="111" y="121" width="6" height="8"/><rect class="w" x="111" y="137" width="6" height="8"/><rect class="w" x="97" y="153" width="6" height="8"/><rect class="w" x="125" y="153" width="6" height="8"/><rect class="w" x="111" y="169" width="6" height="8"/><rect class="w" x="125" y="169" width="6" height="8"/><rect class="w" x="111" y="201" width="6" height="8"/><rect class="b" x="142" y="119" width="54" height="101"/><rect class="w" x="151" y="131" width="6" height="8"/><rect class="w" x="151" y="147" width="6" height="8"/><rect class="w" x="165" y="147" width="6" height="8"/><rect class="w" x="179" y="147" width="6" height="8"/><rect class="w" x="165" y="163" width="6" height="8"/><rect class="w" x="151" y="211" width="6" height="8"/><rect class="w" x="165" y="211" width="6" height="8"/><rect class="b" x="196" y="108" width="110" height="112"/><rect class="w" x="275" y="120" width="6" height="8"/><rect class="w" x="289" y="120" width="6" height="8"/><rect class="w" x="205" y="136" width="6" height="8"/><rect class="w" x="233" y="136" width="6" height="8"/><rect class="w" x="261" y="152" width="6" height="8"/><rect class="w" x="219" y="168" width="6" height="8"/><rect class="w" x="233" y="168" width="6" height="8"/><rect class="w" x="275" y="168" width="6" height="8"/><rect class="w" x="205" y="184" width="6" height="8"/><rect class="w" x="219" y="184" width="6" height="8"/><rect class="w" x="233" y="184" width="6" height="8"/><rect class="w" x="275" y="184" width="6" height="8"/><rect class="w" x="289" y="184" width="6" height="8"/><rect class="b" x="314" y="77" width="70" height="143"/><rect class="w late" x="323" y="89" width="6" height="8"/><rect class="w" x="351" y="105" width="6" height="8"/><rect class="w" x="351" y="185" width="6" height="8"/><rect class="b" x="392" y="38" width="84" height="182"/><rect class="w" x="401" y="50" width="6" height="8"/><rect class="w late" x="429" y="50" width="6" height="8"/><rect class="w" x="401" y="66" width="6" height="8"/><rect class="w" x="401" y="82" width="6" height="8"/><rect class="w late" x="415" y="82" width="6" height="8"/><rect class="w" x="457" y="82" width="6" height="8"/><rect class="w" x="401" y="98" width="6" height="8"/><rect class="w" x="429" y="114" width="6" height="8"/><rect class="w" x="401" y="146" width="6" height="8"/><rect class="w" x="415" y="162" width="6" height="8"/><rect class="w" x="429" y="162" width="6" height="8"/><rect class="w" x="457" y="162" width="6" height="8"/><rect class="w" x="401" y="178" width="6" height="8"/><rect class="w" x="443" y="194" width="6" height="8"/><rect class="w late" x="457" y="194" width="6" height="8"/><rect class="w" x="415" y="210" width="6" height="8"/><rect class="b" x="476" y="122" width="110" height="98"/><rect class="w" x="485" y="134" width="6" height="8"/><rect class="w" x="513" y="134" width="6" height="8"/><rect class="w" x="569" y="134" width="6" height="8"/><rect class="w" x="485" y="150" width="6" height="8"/><rect class="w" x="541" y="150" width="6" height="8"/><rect class="w" x="555" y="150" width="6" height="8"/><rect class="w" x="485" y="166" width="6" height="8"/><rect class="w" x="541" y="166" width="6" height="8"/><rect class="w" x="555" y="166" width="6" height="8"/><rect class="w" x="541" y="182" width="6" height="8"/><rect class="w" x="485" y="198" width="6" height="8"/><rect class="w" x="555" y="198" width="6" height="8"/><rect class="b" x="586" y="28" width="84" height="192"/><rect class="w" x="637" y="40" width="6" height="8"/><rect class="w" x="637" y="56" width="6" height="8"/><rect class="w" x="637" y="88" width="6" height="8"/><rect class="w late" x="637" y="104" width="6" height="8"/><rect class="w" x="595" y="120" width="6" height="8"/><rect class="w" x="623" y="120" width="6" height="8"/><rect class="w" x="595" y="136" width="6" height="8"/><rect class="w" x="609" y="136" width="6" height="8"/><rect class="w" x="651" y="152" width="6" height="8"/><rect class="w" x="595" y="168" width="6" height="8"/><rect class="w" x="623" y="168" width="6" height="8"/><rect class="w" x="623" y="200" width="6" height="8"/><rect class="b" x="674" y="29" width="96" height="191"/><rect class="b" x="719" y="15" width="6" height="14"/><rect class="w late" x="725" y="41" width="6" height="8"/><rect class="w" x="753" y="57" width="6" height="8"/><rect class="w" x="739" y="73" width="6" height="8"/><rect class="w" x="683" y="89" width="6" height="8"/><rect class="w" x="683" y="105" width="6" height="8"/><rect class="w" x="725" y="105" width="6" height="8"/><rect class="w late" x="753" y="105" width="6" height="8"/><rect class="w" x="683" y="121" width="6" height="8"/><rect class="w" x="697" y="121" width="6" height="8"/><rect class="w" x="683" y="137" width="6" height="8"/><rect class="w" x="711" y="137" width="6" height="8"/><rect class="w" x="739" y="137" width="6" height="8"/><rect class="w" x="753" y="137" width="6" height="8"/><rect class="w" x="753" y="153" width="6" height="8"/><rect class="w" x="683" y="169" width="6" height="8"/><rect class="w" x="697" y="185" width="6" height="8"/><rect class="w" x="711" y="201" width="6" height="8"/><rect class="w" x="753" y="201" width="6" height="8"/><rect class="b" x="770" y="134" width="62" height="86"/><rect class="w" x="779" y="146" width="6" height="8"/><rect class="w" x="793" y="162" width="6" height="8"/><rect class="w late" x="793" y="178" width="6" height="8"/><rect class="w" x="807" y="178" width="6" height="8"/><rect class="w" x="779" y="210" width="6" height="8"/><rect class="b" x="832" y="138" width="126" height="82"/><rect class="w late" x="841" y="150" width="6" height="8"/><rect class="w" x="911" y="150" width="6" height="8"/><rect class="w" x="925" y="150" width="6" height="8"/><rect class="w" x="939" y="150" width="6" height="8"/><rect class="w" x="841" y="166" width="6" height="8"/><rect class="w" x="855" y="166" width="6" height="8"/><rect class="w" x="897" y="166" width="6" height="8"/><rect class="w" x="925" y="166" width="6" height="8"/><rect class="w" x="939" y="166" width="6" height="8"/><rect class="w" x="883" y="182" width="6" height="8"/><rect class="w" x="925" y="182" width="6" height="8"/><rect class="w" x="939" y="182" width="6" height="8"/><rect class="w" x="911" y="198" width="6" height="8"/><rect class="b" x="958" y="53" width="126" height="167"/><rect class="w" x="967" y="65" width="6" height="8"/><rect class="w" x="1023" y="65" width="6" height="8"/><rect class="w" x="1037" y="65" width="6" height="8"/><rect class="w" x="1065" y="65" width="6" height="8"/><rect class="w" x="981" y="81" width="6" height="8"/><rect class="w" x="1051" y="81" width="6" height="8"/><rect class="w" x="1065" y="81" width="6" height="8"/><rect class="w" x="967" y="97" width="6" height="8"/><rect class="w" x="1009" y="97" width="6" height="8"/><rect class="w" x="1065" y="97" width="6" height="8"/><rect class="w" x="967" y="113" width="6" height="8"/><rect class="w" x="995" y="113" width="6" height="8"/><rect class="w" x="1009" y="113" width="6" height="8"/><rect class="w" x="1037" y="113" width="6" height="8"/><rect class="w" x="1051" y="113" width="6" height="8"/><rect class="w" x="981" y="129" width="6" height="8"/><rect class="w" x="995" y="129" width="6" height="8"/><rect class="w" x="1037" y="129" width="6" height="8"/><rect class="w" x="1051" y="129" width="6" height="8"/><rect class="w" x="1065" y="129" width="6" height="8"/><rect class="w late" x="1023" y="145" width="6" height="8"/><rect class="w" x="1037" y="145" width="6" height="8"/><rect class="w" x="1051" y="145" width="6" height="8"/><rect class="w" x="1023" y="161" width="6" height="8"/><rect class="w" x="1009" y="193" width="6" height="8"/><rect class="w" x="967" y="209" width="6" height="8"/><rect class="w late" x="1023" y="209" width="6" height="8"/><rect class="b" x="1092" y="57" width="126" height="163"/><rect class="b" x="1152" y="43" width="6" height="14"/><rect class="w" x="1185" y="69" width="6" height="8"/><rect class="w" x="1101" y="85" width="6" height="8"/><rect class="w" x="1129" y="85" width="6" height="8"/><rect class="w" x="1143" y="85" width="6" height="8"/><rect class="w" x="1185" y="85" width="6" height="8"/><rect class="w" x="1101" y="101" width="6" height="8"/><rect class="w" x="1129" y="101" width="6" height="8"/><rect class="w" x="1157" y="101" width="6" height="8"/><rect class="w" x="1199" y="101" width="6" height="8"/><rect class="w" x="1115" y="117" width="6" height="8"/><rect class="w" x="1115" y="133" width="6" height="8"/><rect class="w" x="1129" y="133" width="6" height="8"/><rect class="w" x="1143" y="133" width="6" height="8"/><rect class="w" x="1115" y="149" width="6" height="8"/><rect class="w" x="1171" y="149" width="6" height="8"/><rect class="w" x="1185" y="149" width="6" height="8"/><rect class="w" x="1199" y="149" width="6" height="8"/><rect class="w" x="1143" y="165" width="6" height="8"/><rect class="w late" x="1185" y="165" width="6" height="8"/><rect class="w" x="1199" y="165" width="6" height="8"/><rect class="w late" x="1101" y="181" width="6" height="8"/><rect class="w" x="1115" y="181" width="6" height="8"/><rect class="w" x="1129" y="181" width="6" height="8"/><rect class="w" x="1143" y="181" width="6" height="8"/><rect class="w" x="1185" y="181" width="6" height="8"/><rect class="w" x="1199" y="181" width="6" height="8"/><rect class="w" x="1171" y="197" width="6" height="8"/><rect class="w" x="1199" y="213" width="6" height="8"/><rect class="b" x="1218" y="73" width="110" height="147"/><rect class="w" x="1255" y="85" width="6" height="8"/><rect class="w late" x="1311" y="101" width="6" height="8"/><rect class="w" x="1241" y="133" width="6" height="8"/><rect class="w" x="1269" y="149" width="6" height="8"/><rect class="w" x="1227" y="165" width="6" height="8"/><rect class="w" x="1283" y="165" width="6" height="8"/><rect class="w late" x="1311" y="165" width="6" height="8"/><rect class="w" x="1311" y="181" width="6" height="8"/><rect class="w" x="1241" y="197" width="6" height="8"/><rect class="w" x="1255" y="197" width="6" height="8"/><rect class="w" x="1311" y="197" width="6" height="8"/><rect class="w" x="1227" y="213" width="6" height="8"/><rect class="w" x="1241" y="213" width="6" height="8"/><rect class="w" x="1255" y="213" width="6" height="8"/><rect class="w late" x="1269" y="213" width="6" height="8"/><rect class="b" x="1332" y="135" width="126" height="85"/><rect class="w" x="1341" y="147" width="6" height="8"/><rect class="w" x="1355" y="147" width="6" height="8"/><rect class="w late" x="1383" y="147" width="6" height="8"/><rect class="w" x="1411" y="147" width="6" height="8"/><rect class="w" x="1341" y="179" width="6" height="8"/><rect class="w" x="1383" y="179" width="6" height="8"/><rect class="w" x="1411" y="179" width="6" height="8"/><rect class="w late" x="1355" y="195" width="6" height="8"/><rect class="w" x="1383" y="195" width="6" height="8"/><rect class="w late" x="1425" y="195" width="6" height="8"/><rect class="w late" x="1341" y="211" width="6" height="8"/><rect class="w" x="1355" y="211" width="6" height="8"/><rect class="w" x="1397" y="211" width="6" height="8"/><rect class="w" x="1411" y="211" width="6" height="8"/></svg>
-  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -711,10 +644,10 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
     <div class="foot-top">
       <div class="foot-brand">
         <a class="brand" href="/" aria-label="Prex home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-60.5 -708.9 3868.5 1129.8" role="img" aria-label="Prex"><g transform="translate(-73.81 -795.97) scale(12.3016)" fill="#5B8CFF"><path fill-rule="evenodd" d="M37 12H83A31 31 0 0 1 83 74H37A31 31 0 0 1 37 12ZM27 33A10 10 0 0 1 27 53ZM46 43A14 14 0 1 0 74 43A14 14 0 1 0 46 43ZM93 33A10 10 0 0 0 93 53Z"/><path d="M22 62Q24 84 10 94Q36 92 50 72Z"/></g><path fill="#F4F6FB" transform="translate(1517.48 0)" d="M73 200V-548H200V-311L183 -312Q187 -394 217.0 -450.5Q247 -507 298.0 -535.5Q349 -564 413 -564Q470 -564 516.5 -543.0Q563 -522 596.5 -484.5Q630 -447 647.5 -396.5Q665 -346 665 -286V-263Q665 -204 648.0 -152.5Q631 -101 598.5 -63.0Q566 -25 519.5 -3.5Q473 18 413 18Q351 18 301.5 -7.5Q252 -33 222.0 -85.5Q192 -138 189 -219L233 -159V200ZM368 -116Q409 -116 439.5 -136.0Q470 -156 487.0 -192.0Q504 -228 504 -275Q504 -322 487.0 -357.0Q470 -392 440.0 -411.5Q410 -431 368 -431Q332 -431 300.0 -414.0Q268 -397 248.5 -365.5Q229 -334 229 -289V-252Q229 -209 249.5 -178.5Q270 -148 302.0 -132.0Q334 -116 368 -116ZM741 0V-548H868V-313H865Q865 -429 914.5 -492.0Q964 -555 1058 -555H1079V-417H1039Q973 -417 937.0 -381.5Q901 -346 901 -279V0ZM1375 19Q1305 19 1251.5 -5.0Q1198 -29 1162.5 -69.5Q1127 -110 1108.5 -160.5Q1090 -211 1090 -264V-284Q1090 -339 1108.5 -389.5Q1127 -440 1162.0 -480.0Q1197 -520 1249.5 -543.5Q1302 -567 1369 -567Q1457 -567 1517.5 -527.5Q1578 -488 1610.0 -424.5Q1642 -361 1642 -286V-232H1157V-323H1545L1493 -281Q1493 -330 1479.0 -365.0Q1465 -400 1437.5 -418.5Q1410 -437 1369 -437Q1327 -437 1298.0 -418.0Q1269 -399 1254.0 -362.5Q1239 -326 1239 -273Q1239 -224 1253.0 -187.5Q1267 -151 1297.0 -131.0Q1327 -111 1375 -111Q1419 -111 1447.0 -128.0Q1475 -145 1485 -170H1632Q1620 -115 1585.0 -72.0Q1550 -29 1497.0 -5.0Q1444 19 1375 19ZM1649 0 1819 -294 1815 -269 1655 -548H1828L1927 -362H1943L2036 -548H2199L2046 -267L2050 -288L2230 0H2056L1938 -199H1922L1811 0Z"/></svg></a>
-        <p>An AI front desk that answers your customers on WhatsApp in under a minute, day and night.</p>
+        <p>An AI services company in Nepal. Customers anywhere can find you, ask you and buy from you.</p>
       </div>
       <nav class="foot-cols" aria-label="Footer">
-        <div><h2>Product</h2><a href="/how-it-works/">How it works</a><a href="/#try">Try the demo</a><a href="/pricing/">Pricing</a><a href="/trust/">Trust and security</a></div>
+        <div><h2>Product</h2><a href="/found/">Free AI check</a><a href="/how-it-works/">How it works</a><a href="/#try">Try the demo</a><a href="/pricing/">Pricing</a><a href="/trust/">Trust and security</a></div>
         <div><h2>Industries</h2><a href="/property/">Property</a><a href="/clinics/">Clinics</a><a href="/education/">Education</a><a href="/export/">Exporters</a><a href="/industries/">All industries</a></div>
         <div><h2>Company</h2><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of service</a><a href="mailto:contact@prexhq.com">contact@prexhq.com</a></div>
         <div><h2>Follow</h2><a href="https://www.facebook.com/profile.php?id=61596306454672" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/prex.hq/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/company/prexhq/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://x.com/prex_hq" rel="me noopener" target="_blank">X</a><a href="https://www.youtube.com/@prexhq" rel="me noopener" target="_blank">YouTube</a></div>
@@ -856,49 +789,20 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
   calc();
 })();
 </script>
-
 <script>
 (function(){
-  var story = document.getElementById('story'); if (!story) return;
-  var stage = story.querySelector('.stage'), items = [].slice.call(story.querySelectorAll('.b3'));
-  var steps = [].slice.call(story.querySelectorAll('.night-steps button')), notif = story.querySelector('.notif');
-  var cap = story.querySelector('.step-caption'), btn = story.querySelector('.pause-btn');
-  var starts = steps.map(function(b){ return +b.dataset.at; }).concat(1);
-  var CYCLE = 20000, p = 0, playing = true, onScreen = true, last = null;
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function render(){
-    var dawn = Math.min(1, Math.max(0, (p - .66) / .14));
-    story.style.setProperty('--dawn', dawn.toFixed(3));
-    items.forEach(function(el){ var until = el.dataset.until; el.classList.toggle('on', p >= +el.dataset.at && !(until && p >= +until)); });
-    var active = 0;
-    for (var i = 0; i < steps.length; i++) if (p >= starts[i]) active = i;
-    steps.forEach(function(b, i){
-      var f = i < active ? 1 : i > active ? 0 : (p - starts[i]) / (starts[i + 1] - starts[i]);
-      b.querySelector('.fill').style.width = (Math.min(1, f) * 100).toFixed(1) + '%';
-      if (i === active) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
-    });
-    cap.textContent = steps[active].querySelector('b').textContent + ': ' + steps[active].querySelector('span').textContent;
-    notif.classList.toggle('on', p >= .74);
-  }
-  function setPlaying(on){
-    playing = on; btn.setAttribute('aria-pressed', on ? 'false' : 'true');
-    btn.querySelector('span').textContent = on ? 'Pause' : 'Play';
-  }
-  function frame(t){
-    if (last === null) last = t;
-    var dt = Math.min(100, t - last); last = t;
-    if (playing && onScreen && !document.hidden){ p += dt / CYCLE; if (p >= 1) p = 0; render(); }
-    requestAnimationFrame(frame);
-  }
-  steps.forEach(function(b, i){ b.addEventListener('click', function(){ p = i === 3 ? .8 : starts[i] + .001; render(); }); });
-  btn.addEventListener('click', function(){ setPlaying(!playing); });
-  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ onScreen = es[0].isIntersecting; }).observe(stage);
-  if (reduce){ p = .62; setPlaying(false); }
-  render();
-  requestAnimationFrame(frame);
+  var f = document.getElementById('v3-check'), i = document.getElementById('v3-biz'), n = document.getElementById('v3-name');
+  if (!f || !i || !n) return;
+  function name(){ return i.value.replace(/\s+/g, ' ').trim().slice(0, 40); }
+  i.addEventListener('input', function(){ n.textContent = name() || 'Your business'; });
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = name();
+    var text = v ? 'Free AI check: ' + v + ' (Web)' : 'Free AI check (Web)';
+    window.open('https://wa.me/9779767594890?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
 })();
 </script>
-
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "51951ddcfcc248439408e782ff1839f8"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
