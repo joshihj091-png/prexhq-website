@@ -368,7 +368,23 @@ section{scroll-margin-top:80px}
 .page-hero .btn-moon:hover{background:#2552C9}
 .page-hero .btn-ghost{color:var(--ink);border-color:#C9D3E3}
 .page-hero .btn-ghost:hover{border-color:var(--ink)}
+/* Industry page tops (Property, Clinics, Education): daylight, the phone demo is the picture; night starts at "While your team sleeps" */
+.hero{color:var(--ink);background:radial-gradient(900px 520px at 78% -14%,rgba(91,140,255,.13),transparent 62%),var(--white);border-bottom:1px solid var(--line)}
+.hero::before,.hero .skyline,.hero .rooftop,.hero .moon{display:none}
+.hero>.wrap,.hero.long>.wrap{padding-bottom:96px}
+.now{color:var(--muted)}
+.now time{color:var(--deep)}
+.hero .lead,.hero .note,.hero .demo-caption{color:var(--muted)}
+.hero .note strong,.hero .note a{color:var(--ink)}
+.hero .btn-moon{background:var(--deep);color:var(--white)}
+.hero .btn-moon:hover{background:#2552C9}
+.hero .btn-ghost{color:var(--ink);border-color:#C9D3E3}
+.hero .btn-ghost:hover{border-color:var(--ink)}
+.hero .phone{box-shadow:0 30px 70px rgba(11,20,38,.22)}
+.feed{padding-top:88px}
 @media (max-width:1000px){
+  .hero>.wrap,.hero.long>.wrap{padding-bottom:64px}
+  .feed{padding-top:64px}
   .nav{background:var(--white);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(11,20,38,.08)}
   .dd-btn{color:var(--muted)}
   .nav-link{color:var(--ink);border-top-color:var(--line)}
