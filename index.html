@@ -515,6 +515,52 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
 @media (max-width:900px){.try-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
 @media (max-width:1000px){.v3-hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:40px;padding-bottom:64px}.v3-art{height:380px;max-width:460px;width:100%;margin:0 auto}.v3-cards,.v3-nums{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.v3-line ol{grid-template-columns:minmax(0,1fr)}.v3-line::before{display:none}.v3-band{padding:72px 0}.v3-art{height:320px}.v3-moon{width:220px;height:220px;margin-left:-110px}.v3-card{width:250px}}
+
+.sc{background:linear-gradient(180deg,#0B1426 0%,#132347 100%);color:var(--pearl);padding:104px 0}
+.sc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:start}
+.sc-side{position:sticky;top:96px}
+.sc h2{font-weight:700;font-size:clamp(32px,4vw,52px);line-height:1.06;letter-spacing:-.035em;color:var(--white);text-wrap:balance;overflow-wrap:anywhere}
+#sc-name{color:var(--moon)}
+.sc-intro{color:var(--silver);font-size:18px;margin-top:16px;max-width:32em}
+.sc-moons{display:flex;gap:14px;margin-top:32px}
+.sc-moon{position:relative;flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 34% 30%,#FFFFFF 0%,#E9EEFB 38%,#B9C8F2 72%,#7F98E3 100%);box-shadow:0 0 0 1px rgba(184,194,209,.35)}
+.sc-shade{position:absolute;inset:-2px;border-radius:50%;background:#1A2B52;transform:translateX(0);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.sc-moon.on{box-shadow:0 0 28px rgba(91,140,255,.55)}
+.sc-moon.on .sc-shade{transform:translateX(-104%)}
+.sc-verdict{margin-top:20px;font-size:19px;line-height:1.45;color:var(--white);min-height:2.9em}
+.sc-go{margin-top:22px;background:var(--white);color:var(--midnight);min-height:56px;padding:0 26px;border-radius:16px;font-size:17px;text-align:center}
+.sc-go:hover{background:#E4EBFF}
+.sc-go:focus-visible,.sc-yn button:focus-visible,.sc-small a:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
+.sc-err{color:#FFC96B;font-size:15px;margin-top:10px}
+.sc-err:empty{display:none}
+.sc-small{color:var(--silver);font-size:14px;margin-top:14px;max-width:30em}
+.sc-small a{color:var(--white);text-underline-offset:3px;text-decoration-color:var(--moon)}
+.sc-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(184,194,209,.22)}
+.sc-q{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;border-bottom:1px solid rgba(184,194,209,.22)}
+.sc-q p{font-size:18px;line-height:1.45;color:#E6EBF4;max-width:30em}
+.sc-q.miss p{color:#FFC96B}
+.sc-yn{display:flex;gap:8px;flex:none}
+.sc-yn button{min-width:64px;min-height:44px;border-radius:999px;border:1.5px solid rgba(184,194,209,.5);background:transparent;color:var(--white);font:600 15px Inter,sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+.sc-yn button:hover{border-color:var(--white)}
+.sc-yn button[data-v="1"][aria-pressed="true"]{background:var(--moon);border-color:var(--moon);color:var(--midnight)}
+.sc-yn button[data-v="0"][aria-pressed="true"]{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.16)}
+.v3-alt{margin-top:6px;font-size:15px}
+.v3-alt a{color:var(--deep);font-weight:600;text-underline-offset:3px}
+@media (max-width:900px){.sc-grid{grid-template-columns:minmax(0,1fr);gap:28px}.sc-side{position:static}}
+@media (max-width:640px){.sc{padding:72px 0}.sc-moons{gap:10px}.sc-moon{width:46px;height:46px}.sc-q{flex-direction:column;align-items:stretch;gap:12px}.sc-q p{font-size:17px}.sc-yn button{flex:1}}
+@media (prefers-reduced-motion:reduce){.sc-shade,.sc-yn button{transition:none}}
+
+@media (max-width:900px){
+  .sc-grid{gap:0}
+  .sc-side{display:contents}
+  .sc h2{order:1}.sc-intro{order:2}
+  .sc-moons{order:3;position:sticky;top:68px;z-index:5;margin-top:20px;padding:12px 0;background:#0F1C37;box-shadow:0 0 0 100vmax #0F1C37;clip-path:inset(0 -100vmax)}
+  .sc-list{order:4;margin-top:8px}
+  .sc-verdict{order:5;margin-top:24px}
+  .sc-go{order:6;justify-self:start;display:inline-flex;align-items:center}
+  .sc-err{order:7}.sc-small{order:8}
+}
+@media (max-width:640px){.sc-go{justify-self:stretch;justify-content:center}}
 </style>
 </head>
 <body>
@@ -536,6 +582,7 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
       <div class="dd">
         <button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-industries">Industries</button>
         <div class="dd-panel" id="dd-industries">
+          <a href="/hotels/"><b>Hotels</b><span>Hotels and homestays</span></a>
           <a href="/property/"><b>Property</b><span>Agencies and developers</span></a>
           <a href="/clinics/"><b>Clinics</b><span>Dental, skin and wellness</span></a>
           <a href="/education/"><b>Education</b><span>Consultancies, schools and courses</span></a>
@@ -584,6 +631,7 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
           <button class="btn btn-deep" type="submit">Check my business, free</button>
         </form>
         <p class="v3-note">First 10 businesses. Report in about 3 days. Opens WhatsApp.</p>
+        <p class="v3-alt"><a href="#self-check">Or take the 30-second self-check</a></p>
       </div>
       <div class="v3-art" aria-hidden="true">
         <div class="v3-moon"><div class="v3-sphere"><i style="left:22%;top:28%;width:46px;height:46px"></i><i style="left:58%;top:56%;width:30px;height:30px"></i><i style="left:40%;top:70%;width:18px;height:18px"></i><div class="v3-shade"></div></div></div>
@@ -591,12 +639,37 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
       </div>
     </div>
   </section>
+  <section class="sc" id="self-check" aria-labelledby="sc-title">
+    <div class="wrap sc-grid">
+      <div class="sc-side">
+        <h2 id="sc-title">How ready is <span id="sc-name">your business</span> for AI search?</h2>
+        <p class="sc-intro">Five honest questions, about 30 seconds. Each yes fills a moon. It's a self-check, not our full AI check.</p>
+        <div class="sc-moons" aria-hidden="true"><span class="sc-moon"><span class="sc-shade"></span></span><span class="sc-moon"><span class="sc-shade"></span></span><span class="sc-moon"><span class="sc-shade"></span></span><span class="sc-moon"><span class="sc-shade"></span></span><span class="sc-moon"><span class="sc-shade"></span></span></div>
+        <p class="sc-verdict" id="sc-verdict" aria-live="polite">No moons yet. Answer the questions to see your score.</p>
+        <a class="btn sc-go" id="sc-go" href="https://wa.me/9779767594890?text=Free%20AI%20check%20(Self-check)" target="_blank" rel="noopener">Send my score, get the free check</a>
+        <p class="sc-err" id="sc-err" role="alert"></p>
+        <p class="sc-small">Opens WhatsApp with your score typed in. Nothing leaves this page until you send it. Rather just ask? <a href="https://wa.me/9779767594890?text=Hi%20Prex" target="_blank" rel="noopener">Message Prex</a></p>
+      </div>
+      <ol class="sc-list">
+          <li class="sc-q" data-gap="Maps profile"><p id="sc-t0">Your business has a Google Maps profile that you manage.</p>
+            <span class="sc-yn" role="group" aria-labelledby="sc-t0"><button type="button" aria-pressed="false" data-v="1">Yes</button><button type="button" aria-pressed="false" data-v="0">No</button></span></li>
+          <li class="sc-q" data-gap="Matching details"><p id="sc-t1">Your phone number and hours are the same on Google, Facebook and your website.</p>
+            <span class="sc-yn" role="group" aria-labelledby="sc-t1"><button type="button" aria-pressed="false" data-v="1">Yes</button><button type="button" aria-pressed="false" data-v="0">No</button></span></li>
+          <li class="sc-q" data-gap="Fast replies"><p id="sc-t2">Customers who message you on WhatsApp get an answer within an hour, even at night.</p>
+            <span class="sc-yn" role="group" aria-labelledby="sc-t2"><button type="button" aria-pressed="false" data-v="1">Yes</button><button type="button" aria-pressed="false" data-v="0">No</button></span></li>
+          <li class="sc-q" data-gap="Recent reviews"><p id="sc-t3">You have reviews from real customers in the last three months.</p>
+            <span class="sc-yn" role="group" aria-labelledby="sc-t3"><button type="button" aria-pressed="false" data-v="1">Yes</button><button type="button" aria-pressed="false" data-v="0">No</button></span></li>
+          <li class="sc-q" data-gap="AI checked"><p id="sc-t4">You've asked an AI app about your business in the last month.</p>
+            <span class="sc-yn" role="group" aria-labelledby="sc-t4"><button type="button" aria-pressed="false" data-v="1">Yes</button><button type="button" aria-pressed="false" data-v="0">No</button></span></li>
+      </ol>
+    </div>
+  </section>
   <section class="v3-band pearl" aria-labelledby="v3-three">
     <div class="wrap">
       <h2 id="v3-three" class="v3-rv">Three moons. Three promises.</h2>
       <div class="v3-cards">
         <a class="v3-rv" href="/found/"><svg viewBox="18 29 28 28" aria-hidden="true" focusable="false"><path d="M27 33A10 10 0 0 1 27 53Z"/></svg><h3>Find you.</h3><p>We fix what AI apps say about you.</p></a>
-        <a class="v3-rv" href="/how-it-works/"><svg viewBox="46 29 28 28" aria-hidden="true" focusable="false"><circle cx="60" cy="43" r="14"/></svg><h3>Ask you.</h3><p>WhatsApp replies in your customer's language.</p></a>
+        <a class="v3-rv" href="/how-it-works/"><svg viewBox="46 29 28 28" aria-hidden="true" focusable="false"><circle cx="60" cy="43" r="14"/></svg><h3>Ask you.</h3><p>WhatsApp answers from your facts, then hands over to your team.</p></a>
         <a class="v3-rv" href="/export/"><svg viewBox="74 29 28 28" aria-hidden="true" focusable="false"><path d="M93 33A10 10 0 0 0 93 53Z"/></svg><h3>Buy from you.</h3><p>Export Desk sells Nepali products abroad.</p></a>
       </div>
     </div>
@@ -664,7 +737,7 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
       </div>
       <nav class="foot-cols" aria-label="Footer">
         <div><h2>Product</h2><a href="/found/">Free AI check</a><a href="/how-it-works/">How it works</a><a href="/#try">Try the demo</a><a href="/pricing/">Pricing</a><a href="/trust/">Trust and security</a></div>
-        <div><h2>Industries</h2><a href="/property/">Property</a><a href="/clinics/">Clinics</a><a href="/education/">Education</a><a href="/export/">Exporters</a><a href="/industries/">All industries</a></div>
+        <div><h2>Industries</h2><a href="/hotels/">Hotels</a><a href="/property/">Property</a><a href="/clinics/">Clinics</a><a href="/education/">Education</a><a href="/export/">Exporters</a><a href="/industries/">All industries</a></div>
         <div><h2>Company</h2><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of service</a><a href="mailto:contact@prexhq.com">contact@prexhq.com</a></div>
         <div><h2>Follow</h2><a href="https://www.facebook.com/prexnepal" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/prex.hq/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/company/prexhq/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://x.com/prex_hq" rel="me noopener" target="_blank">X</a><a href="https://www.youtube.com/@prexhq" rel="me noopener" target="_blank">YouTube</a></div>
       </nav>
@@ -817,6 +890,53 @@ a.tile .go{margin-top:auto;font-weight:600;color:var(--deep);font-size:15px}
     var text = v ? 'Free AI check: ' + v + ' (Web)' : 'Free AI check (Web)';
     window.open('https://wa.me/9779767594890?text=' + encodeURIComponent(text), '_blank', 'noopener');
   });
+})();
+</script>
+<script>
+(function(){
+  var list = document.querySelector('.sc-list'); if (!list) return;
+  var rows = [].slice.call(list.querySelectorAll('.sc-q')), moons = [].slice.call(document.querySelectorAll('.sc-moon'));
+  var answers = rows.map(function(){ return null; });
+  var verdict = document.getElementById('sc-verdict'), err = document.getElementById('sc-err'), go = document.getElementById('sc-go');
+  var nameEl = document.getElementById('sc-name'), biz = document.getElementById('v3-biz');
+  function name(){ return biz ? biz.value.replace(/\s+/g, ' ').trim().slice(0, 40) : ''; }
+  if (biz) biz.addEventListener('input', function(){ nameEl.textContent = name() || 'your business'; });
+  function score(){ return answers.filter(function(a){ return a === true; }).length; }
+  function left(){ return answers.filter(function(a){ return a === null; }).length; }
+  function update(){
+    var s = score(), l = left();
+    moons.forEach(function(m, i){ m.classList.toggle('on', i < s); });
+    if (l) { verdict.textContent = (s === 1 ? '1 moon' : s + ' moons') + ' so far. ' + l + (l === 1 ? ' question' : ' questions') + ' to go.'; return; }
+    verdict.textContent = s <= 1 ? s + ' of 5 moons. AI may not know your business exists yet. That can be fixed.'
+      : s <= 3 ? s + ' of 5 moons. AI can find you, but it may give customers the wrong details.'
+      : s === 4 ? '4 of 5 moons. You\'re in good shape. The free check finds what\'s left.'
+      : 'Full moon. The free check shows whether AI agrees.';
+  }
+  rows.forEach(function(row, i){
+    [].forEach.call(row.querySelectorAll('button'), function(b){
+      b.addEventListener('click', function(){
+        answers[i] = b.getAttribute('data-v') === '1';
+        [].forEach.call(row.querySelectorAll('button'), function(o){ o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        row.classList.remove('miss');
+        if (!left()) err.textContent = '';
+        update();
+      });
+    });
+  });
+  go.addEventListener('click', function(e){
+    var l = left();
+    if (l) {
+      e.preventDefault();
+      err.textContent = 'Answer all five questions first. ' + l + ' left.';
+      rows.forEach(function(r, i){ r.classList.toggle('miss', answers[i] === null); });
+      return;
+    }
+    var gaps = rows.filter(function(r, i){ return !answers[i]; }).map(function(r){ return r.getAttribute('data-gap'); });
+    var n = name();
+    var text = 'Free AI check (Self-check)' + (n ? ': ' + n : '') + '. My score: ' + score() + ' of 5.' + (gaps.length ? ' Gaps: ' + gaps.join(', ') + '.' : '');
+    go.href = 'https://wa.me/9779767594890?text=' + encodeURIComponent(text);
+  });
+  update();
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "51951ddcfcc248439408e782ff1839f8"}'></script><!-- End Cloudflare Web Analytics -->
